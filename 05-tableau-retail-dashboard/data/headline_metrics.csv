@@ -1,0 +1,17 @@
+,value
+rows_total,1067371
+sales_rows,1041670
+return_rows,22951
+date_from,2009-12-01
+date_to,2011-12-09
+total_revenue_gbp,20972594.57
+returns_value_gbp,-1526667.86
+orders,40077
+avg_order_value_gbp,523.31
+customers,5878
+countries,43
+uk_revenue_share_pct,85.2
+champions_customers,1806
+champions_revenue_gbp,13434457.38
+champions_revenue_share_pct,64.1
+at_risk_customers,888
