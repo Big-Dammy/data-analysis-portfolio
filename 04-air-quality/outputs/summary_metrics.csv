@@ -1,0 +1,26 @@
+,value
+hourly_records,9357
+from,2004-03-10 18:00:00
+to,2005-04-04 14:00:00
+co_mean_mg_m3,2.15
+co_max_mg_m3,11.9
+nox_mean_ppb,246.9
+no2_mean_ug_m3,113.1
+benzene_mean_ug_m3,10.1
+nmhc_missing_pct,90.2
+co_missing_pct,18.0
+corr_sensorS1_vs_CO,0.879
+corr_sensorS3_vs_NOx,-0.656
+corr_sensorS4_vs_NO2,0.157
+corr_CO_vs_NOx,0.795
+corr_CO_vs_benzene,0.931
+co_peak_hour,19
+co_peak_hour_mean,3.73
+co_quiet_hour,5
+co_quiet_hour_mean,0.71
+nox_worst_month,2004-11-30
+nox_worst_month_mean,424.2
+nox_best_month,2004-08-31
+nox_best_month_mean,75.9
+co_weekday_mean,2.36
+co_weekend_mean,1.65

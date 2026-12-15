@@ -1,0 +1,14 @@
+,value
+transactions_rows,1067371
+sales_rows,1041670
+return_rows,22951
+date_from,2009-12-01
+date_to,2011-12-09
+total_revenue_gbp,20972594.57
+returns_value_gbp,-1526667.86
+unique_invoices,40077
+unique_customers,5878
+unique_products,4917
+countries,43
+avg_order_value_gbp,523.31
+uk_revenue_share_pct,85.2
